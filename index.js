@@ -12,7 +12,7 @@ app.get("/head" , (req , res)=>{
 })
 app.get("/" , (req , res)=>{
     res.status(200).json({
-        message:"this  is good"
+        message:"this  is good some changes"
     })
 })
 
